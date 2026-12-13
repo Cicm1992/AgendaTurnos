@@ -1,0 +1,313 @@
+
+/* ==========================================
+   AgendaTurnos - Estilos del portal web
+   Proyecto académico DevOps - IACC
+   ========================================== */
+
+/* Configuración general */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f5f9;
+    color: #334155;
+    line-height: 1.6;
+}
+
+/* Contenedor principal */
+.contenedor {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Encabezado */
+header {
+    background: linear-gradient(135deg, #075985, #0d9488);
+    color: white;
+    padding: 35px 0;
+}
+
+header h1 {
+    font-size: 38px;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 17px;
+    color: #e0f2fe;
+}
+
+/* Menú de navegación */
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    background-color: #ffffff;
+    padding: 15px;
+    gap: 25px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+nav a {
+    color: #075985;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #0d9488;
+}
+
+/* Secciones */
+section {
+    margin: 30px 0;
+    padding: 30px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+h2 {
+    color: #075985;
+    margin-bottom: 20px;
+    font-size: 26px;
+}
+
+h3 {
+    color: #0f766e;
+    margin-bottom: 10px;
+}
+
+p {
+    margin-bottom: 12px;
+}
+
+/* Sección de bienvenida */
+.bienvenida {
+    background: linear-gradient(135deg, #e0f2fe, #ccfbf1);
+    padding: 40px;
+}
+
+.bienvenida h2 {
+    font-size: 32px;
+    margin-top: 15px;
+}
+
+.bienvenida p {
+    max-width: 700px;
+    font-size: 17px;
+}
+
+/* Indicador del estado del servicio */
+.estado {
+    display: inline-block;
+    background-color: #dcfce7;
+    color: #166534;
+    padding: 6px 16px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Botones */
+.boton,
+button {
+    display: inline-block;
+    background-color: #0d9488;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.boton:hover,
+button:hover {
+    background-color: #0f766e;
+}
+
+/* Tarjetas de especialidades */
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.tarjeta {
+    background-color: #f8fafc;
+    padding: 25px;
+    border: 1px solid #e2e8f0;
+    border-left: 4px solid #0d9488;
+    border-radius: 10px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Tabla de horarios disponibles */
+.tabla-responsive {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th,
+td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+th {
+    background-color: #075985;
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f1f5f9;
+}
+
+tbody tr:hover {
+    background-color: #e0f2fe;
+}
+
+td:last-child {
+    color: #15803d;
+    font-weight: bold;
+}
+
+/* Aviso de formulario demostrativo */
+.aviso {
+    background-color: #fef3c7;
+    color: #92400e;
+    border-left: 4px solid #f59e0b;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 25px;
+}
+
+/* Formulario de solicitud */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 700px;
+}
+
+label {
+    font-weight: bold;
+    color: #334155;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background-color: #ffffff;
+    font-size: 15px;
+    font-family: inherit;
+}
+
+input:focus,
+select:focus {
+    outline: 2px solid #0d9488;
+    border-color: #0d9488;
+}
+
+form button {
+    margin-top: 15px;
+}
+
+/* Estado general del servicio */
+.servicio {
+    border-left: 5px solid #16a34a;
+    background-color: #f0fdf4;
+}
+
+.servicio h2 {
+    color: #166534;
+}
+
+/* Página de verificación */
+.verificacion {
+    max-width: 750px;
+    margin: 50px auto;
+    padding: 40px;
+    text-align: center;
+}
+
+.verificacion h1 {
+    color: #166534;
+    margin-bottom: 20px;
+}
+
+.verificacion .boton {
+    margin-top: 20px;
+}
+
+/* Pie de página */
+footer {
+    background-color: #0f172a;
+    color: #cbd5e1;
+    text-align: center;
+    padding: 30px 15px;
+    margin-top: 40px;
+}
+
+footer p {
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+/* Adaptación a dispositivos móviles */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    .bienvenida {
+        padding: 25px;
+    }
+
+    .bienvenida h2 {
+        font-size: 26px;
+    }
+
+    th,
+    td {
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    .verificacion {
+        margin: 20px auto;
+        padding: 25px;
+    }
+}

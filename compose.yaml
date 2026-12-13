@@ -1,0 +1,46 @@
+
+# Proyecto: AgendaTurnos
+# Asignatura: DevOps - Semana 8
+# Configuración del entorno de desarrollo simulado
+
+services:
+
+  # Servicio web de AgendaTurnos
+  web:
+
+    # Construir la imagen utilizando el Dockerfile
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    # Nombre de la imagen
+    image: agendaturnos:1.0.0
+
+    # Nombre del contenedor
+    container_name: agendaturnos-web
+
+    # Puerto del equipo local y puerto interno
+    ports:
+      - "8080:80"
+
+    # Política de reinicio
+    restart: unless-stopped
+
+    # Límites de recursos del contenedor
+    mem_limit: 256m
+    cpus: 0.50
+
+    # Verificación automática del servicio
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1/verificacion.html"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 5s
+
+    # Configuración y rotación de logs
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

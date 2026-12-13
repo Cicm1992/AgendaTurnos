@@ -1,0 +1,206 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgendaTurnos | Portal de Horas Médicas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="contenedor">
+            <h1>AgendaTurnos</h1>
+            <p>Portal de información y solicitud de horas médicas</p>
+        </div>
+    </header>
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#especialidades">Especialidades</a>
+        <a href="#horarios">Horarios</a>
+        <a href="#solicitud">Solicitar hora</a>
+        <a href="verificacion.html">Estado del servicio</a>
+    </nav>
+
+    <main class="contenedor">
+
+        <section id="inicio" class="bienvenida">
+            <span class="estado">● Servicio operativo</span>
+            <h2>Bienvenido a AgendaTurnos</h2>
+            <p>
+                Consulta nuestras especialidades médicas,
+                revisa los horarios disponibles y conoce
+                cómo solicitar una hora de atención.
+            </p>
+            <a class="boton" href="#solicitud">
+                Solicitar hora médica
+            </a>
+        </section>
+
+        <section id="especialidades">
+            <h2>Especialidades médicas</h2>
+
+            <div class="tarjetas">
+
+                <article class="tarjeta">
+                    <h3>Medicina General</h3>
+                    <p>Evaluación médica y atención integral.</p>
+                </article>
+
+                <article class="tarjeta">
+                    <h3>Pediatría</h3>
+                    <p>Atención médica de niños y adolescentes.</p>
+                </article>
+
+                <article class="tarjeta">
+                    <h3>Cardiología</h3>
+                    <p>Prevención y cuidado cardiovascular.</p>
+                </article>
+
+                <article class="tarjeta">
+                    <h3>Traumatología</h3>
+                    <p>Atención de lesiones musculares y óseas.</p>
+                </article>
+
+                <article class="tarjeta">
+                    <h3>Dermatología</h3>
+                    <p>Evaluación y cuidado de la piel.</p>
+                </article>
+
+                <article class="tarjeta">
+                    <h3>Nutrición</h3>
+                    <p>Orientación alimentaria y vida saludable.</p>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="horarios">
+            <h2>Horarios disponibles</h2>
+
+            <p>Horarios simulados para fines académicos.</p>
+
+            <div class="tabla-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Especialidad</th>
+                            <th>Día</th>
+                            <th>Horario</th>
+                            <th>Disponibilidad</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Medicina General</td>
+                            <td>Lunes</td>
+                            <td>09:00 - 12:00</td>
+                            <td>Disponible</td>
+                        </tr>
+
+                        <tr>
+                            <td>Pediatría</td>
+                            <td>Martes</td>
+                            <td>10:00 - 13:00</td>
+                            <td>Disponible</td>
+                        </tr>
+
+                        <tr>
+                            <td>Cardiología</td>
+                            <td>Miércoles</td>
+                            <td>14:00 - 17:00</td>
+                            <td>Disponible</td>
+                        </tr>
+
+                        <tr>
+                            <td>Traumatología</td>
+                            <td>Jueves</td>
+                            <td>09:00 - 13:00</td>
+                            <td>Disponible</td>
+                        </tr>
+
+                        <tr>
+                            <td>Dermatología</td>
+                            <td>Viernes</td>
+                            <td>10:00 - 14:00</td>
+                            <td>Disponible</td>
+                        </tr>
+
+                        <tr>
+                            <td>Nutrición</td>
+                            <td>Viernes</td>
+                            <td>15:00 - 17:00</td>
+                            <td>Disponible</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="solicitud">
+            <h2>Solicitud de hora médica</h2>
+
+            <p class="aviso">
+                Formulario demostrativo. No almacena datos
+                ni genera reservas reales.
+                No ingrese información personal real.
+            </p>
+
+            <form>
+
+                <label for="nombre">Nombre completo</label>
+                <input type="text" id="nombre"
+                       placeholder="Nombre de ejemplo">
+
+                <label for="correo">Correo electrónico</label>
+                <input type="email" id="correo"
+                       placeholder="ejemplo@correo.cl">
+
+                <label for="especialidad">Especialidad médica</label>
+                <select id="especialidad">
+                    <option value="">Seleccione una especialidad</option>
+                    <option>Medicina General</option>
+                    <option>Pediatría</option>
+                    <option>Cardiología</option>
+                    <option>Traumatología</option>
+                    <option>Dermatología</option>
+                    <option>Nutrición</option>
+                </select>
+
+                <label for="fecha">Fecha solicitada</label>
+                <input type="date" id="fecha">
+
+                <label for="hora">Hora solicitada</label>
+                <input type="time" id="hora">
+
+                <button type="button">
+                    Solicitar hora (demostración)
+                </button>
+
+            </form>
+        </section>
+
+        <section class="servicio">
+            <h2>Estado general del servicio</h2>
+            <p>Portal web AgendaTurnos</p>
+            <p>Versión: 1.0.0</p>
+            <p>Entorno: Desarrollo simulado</p>
+
+            <a class="boton" href="verificacion.html">
+                Verificar servicio
+            </a>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>AgendaTurnos | Proyecto académico DevOps</p>
+        <p>IACC - Ingeniería en Informática - 2026</p>
+        <p>Aplicación de demostración sin reservas reales.</p>
+    </footer>
+
+</body>
+</html>

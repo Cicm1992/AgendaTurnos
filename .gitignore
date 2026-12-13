@@ -1,0 +1,40 @@
+
+# Proyecto: AgendaTurnos
+# Asignatura: DevOps - Semana 8
+
+# Archivos de configuración local
+.vscode/
+.idea/
+
+# Archivos temporales
+*.tmp
+*.temp
+*.bak
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Variables de entorno y credenciales
+.env
+.env.*
+*.pem
+*.key
+secrets/
+
+# Archivos de registros locales
+*.log
+logs/
+
+# Evidencias locales del informe
+evidencias/
+
+# Archivos comprimidos
+*.zip
+*.rar
+*.7z
+
+# Archivos de cache
+.cache/
+__pycache__/
