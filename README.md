@@ -142,3 +142,19 @@ ni información personal en el repositorio.
 - Año: 2026.
 
 Proyecto desarrollado exclusivamente con fines académicos.
+
+## Validación de cambios mediante Pull Request
+
+Los cambios realizados en ramas secundarias deben ser
+validados mediante GitHub Actions antes de integrarse
+en la rama principal main.
+
+El pipeline ejecuta automáticamente los jobs Build y Test
+cuando se genera un Pull Request.
+
+El job Deploy se ejecuta únicamente cuando se realiza
+un push sobre la rama principal main.
+
+Este mecanismo permite controlar la calidad de los cambios
+y evitar despliegues de versiones que no hayan superado
+las pruebas automatizadas.
